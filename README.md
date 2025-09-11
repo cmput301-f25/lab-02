@@ -2,7 +2,7 @@
 
 ## Student Details
 
-- **Full Name:** `<Enter name>`
+- **Full Name:** Rahul Ghosh
 - **CCID:** `<Enter ccid>`
 
 ## References and Resources
