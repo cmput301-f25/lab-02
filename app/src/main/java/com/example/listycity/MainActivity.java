@@ -49,7 +49,6 @@ public class MainActivity extends AppCompatActivity {
         AddCity.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Toast.makeText(MainActivity.this, "Button Clicked!", Toast.LENGTH_SHORT).show();
                 cityInputGroup.setVisibility(View.VISIBLE);
                 cityEnter.requestFocus();
             }
