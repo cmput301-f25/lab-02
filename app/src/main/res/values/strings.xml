@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ListyCity</string>
+    <string name="add_city">ADD CITY</string>
+    <string name="delete_city">DELETE CITY</string>
+    <string name="confirm">CONFIRM</string>
+    <string name="city_name_hint">City name</string>
+</resources>
